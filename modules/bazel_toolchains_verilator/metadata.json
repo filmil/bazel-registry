@@ -12,7 +12,8 @@
         "github:filmil/bazel_toolchains_verilator"
     ],
     "versions": [
-        "0.1.0"
+        "0.1.0",
+        "0.1.1"
     ],
     "yanked_versions": {}
 }
