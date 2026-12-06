@@ -1,0 +1,9 @@
+{
+    "integrity": "sha256-0f712ujONCHuSUBSuX9xIJrm7dpnI7fdqYH3PdnoeKc=",
+    "strip_prefix": "",
+    "url": "https://github.com/filmil/bazel_rules_em/releases/download/v0.1.1/bazel_rules_em-v0.1.1.zip",
+    "patches": {
+        "module_dot_bazel_version.patch": "sha256-gff1O9eBx8RHQXWdnwNcOGHxW7Y83+ZS663cOSW/098="
+    },
+    "patch_strip": 1
+}
