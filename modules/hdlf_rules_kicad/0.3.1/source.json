@@ -1,0 +1,9 @@
+{
+    "integrity": "sha256-QecovPCx7IWRsQzbIPUu8UYbr2/S1t4AC4av6T9lsOM=",
+    "strip_prefix": "",
+    "url": "https://github.com/filmil/bazel_rules_kicad/releases/download/v0.3.1/bazel_rules_kicad-v0.3.1.zip",
+    "patches": {
+        "module_dot_bazel_version.patch": "sha256-mGZ+pjSzMrDJBj3OpVJyNaWAb5PYnZ3gZ4LcdZz43ZY="
+    },
+    "patch_strip": 1
+}
