@@ -1,0 +1,9 @@
+{
+    "integrity": "sha256-XffmPK0qh5TpEns4q/H8fta8wqgX2E9lmqHv8LzhQns=",
+    "strip_prefix": "upspin-gdrive-46.1.5",
+    "url": "https://github.com/filmil/upspin-gdrive/releases/download/v46.1.5/v46.1.5.tar.gz",
+    "patches": {
+        "module_dot_bazel_version.patch": "sha256-5TRLfh4CNlX1UGrpvLURq2x1QlisbryhkflvOR4nMj8="
+    },
+    "patch_strip": 1
+}
