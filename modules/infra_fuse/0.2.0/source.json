@@ -1,0 +1,9 @@
+{
+    "integrity": "sha256-KJsamicFW8/BwA2bukyMcD5jBpP3Rnl8cfrs07Cg6FI=",
+    "strip_prefix": "",
+    "url": "https://github.com/filmil/infra-fuse/releases/download/v0.2.0/infra-fuse-v0.2.0.zip",
+    "patches": {
+        "module_dot_bazel_version.patch": "sha256-Y6lR1Z5RmknxFNjboaVPyJyMgR2cUnPCV915yC/4VjU="
+    },
+    "patch_strip": 1
+}
