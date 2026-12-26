@@ -1,0 +1,9 @@
+{
+    "integrity": "sha256-+PhIX6AKxzrIbwKwlAXe+fANEHxJwI/gF1vRqh6RhOM=",
+    "strip_prefix": "",
+    "url": "https://github.com/filmil/bazel_rules_vivado/releases/download/v4.6.1/bazel_rules_vivado-v4.6.1.zip",
+    "patches": {
+        "module_dot_bazel_version.patch": "sha256-dr51wVkyWAp+N/t/I6XLmP2hFa1yvFoS8q6OOl+n/oU="
+    },
+    "patch_strip": 1
+}
