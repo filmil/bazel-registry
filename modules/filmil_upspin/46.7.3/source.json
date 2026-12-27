@@ -1,0 +1,9 @@
+{
+    "integrity": "sha256-e3BRMuE8oQqN0judJRsPK+GStyES3YwHFAk/1FAB9k8=",
+    "strip_prefix": "upspin-46.7.3",
+    "url": "https://github.com/filmil/upspin/releases/download/v46.7.3/v46.7.3.tar.gz",
+    "patches": {
+        "module_dot_bazel_version.patch": "sha256-Ww+0Z3d+mUob6PlMdvRoXqej36UfgnRYiNa+1OT+yQg="
+    },
+    "patch_strip": 1
+}
