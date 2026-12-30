@@ -1,0 +1,35 @@
+# The presubmit of a registry runs on a machine with no Vivado: it has no
+# installer archive for the hermetic mode, and no `xilinx-vivado` image for
+# the docker mode that integration/.bazelrc selects. Almost every target of
+# the test module runs Vivado when it is built: the libraries, the
+# syntheses, the place and route steps, the simulations and the
+# `vivado_test` targets. So no task here runs the build or the test actions
+# of `//...`.
+#
+# * `run_tests` tests only the targets that run no Vivado. Add a test of the
+#   test module here when it needs no Vivado.
+# * `analyze_targets` loads and analyses the targets that `//...` matches,
+#   which leaves out those tagged `manual`, and `--nobuild` stops Bazel
+#   before any action runs. It finds a release whose rules do not load, or
+#   do not resolve the toolchain of the docker mode, in a module that uses
+#   them. It does not run the tests, so it does not replace `run_tests`.
+bcr_test_module:
+  module_path: "integration"
+  matrix:
+    platform: ["ubuntu2204"]
+    bazel: [8.x]
+  tasks:
+    run_tests:
+      name: "Run test module"
+      platform: ${{ platform }}
+      bazel: ${{ bazel }}
+      test_targets:
+        - "//:vivado_config_test"
+    analyze_targets:
+      name: "Analyze test module"
+      platform: ${{ platform }}
+      bazel: ${{ bazel }}
+      build_flags:
+        - "--nobuild"
+      build_targets:
+        - "//..."
